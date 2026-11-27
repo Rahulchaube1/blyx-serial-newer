@@ -1,0 +1,12 @@
+{
+  "serial_newer": {
+    "prefix": "serial_newer",
+    "body": "serial_newer(${1:candidate}, ${2:baseline})",
+    "description": "Serial Newer \u00b7 Compare unsigned 32-bit serial numbers under half-range ordering. Equal and exactly half-range pairs return false."
+  },
+  "Import serial_newer": {
+    "prefix": "use_serial_newer",
+    "body": "use vendor::serial_newer::serial_newer;",
+    "description": "Import the installed Serial Newer module"
+  }
+}
