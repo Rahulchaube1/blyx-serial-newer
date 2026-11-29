@@ -6,6 +6,9 @@ Compare unsigned 32-bit serial numbers under half-range ordering. Equal and exac
 
 Systems, queues and reliability · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-serial-newer](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-serial-newer.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-serial-newer)
+
 ## Function
 
 ```blyx
